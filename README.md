@@ -161,36 +161,44 @@ Fixed nullable Avro union `nullValues` handling consistently across branch order
 
 ### 📡 **Streamshub Console**
 
-Added Kafka topic-leader and replica-storage readiness checks to improve integration-test reliability.
+Added Kafka topic-leader and replica-storage readiness checks for integration-test reliability, Kafka configuration descriptions in resource configuration tables, and deterministic SSE cancellation testing.
 
-[PR #3118](https://github.com/streamshub/console/pull/3118), [PR #3119](https://github.com/streamshub/console/pull/3119) · <img src="https://img.shields.io/badge/Merged-2da44e?style=flat-square" height="18" alt="Merged" />
+[PR #3118](https://github.com/streamshub/console/pull/3118), [PR #3119](https://github.com/streamshub/console/pull/3119), [PR #3158](https://github.com/streamshub/console/pull/3158), [PR #3193](https://github.com/streamshub/console/pull/3193) · <img src="https://img.shields.io/badge/Merged-2da44e?style=flat-square" height="18" alt="Merged" />
 
 <hr />
 
 ### 🟢 **Quarkus**
 
-Documented Qute dependency template configuration.
+Documented Qute dependency template configuration, including alternative expression syntax and packaging examples.
 
 [PR #58226](https://github.com/quarkusio/quarkus/pull/58226) · <img src="https://img.shields.io/badge/Merged-2da44e?style=flat-square" height="18" alt="Merged" />
 
 </td>
 <td width="50%" valign="top">
 
-<strong>🟡 In Review</strong>
-
-### 📡 **Streamshub Console**
-
-Added Kafka configuration descriptions to resource configuration tables.
-
-[PR #3158](https://github.com/streamshub/console/pull/3158) · <img src="https://img.shields.io/badge/Open-9a6700?style=flat-square" height="18" alt="Open" />
-
-<hr />
+<strong>🟡 Open Pull Requests</strong>
 
 ### 🔴 **Kestra**
 
 Fixed shutdown handling so a context shutdown failure cannot prevent the worker process from exiting.
 
 [PR #21741](https://github.com/kestra-io/kestra/pull/21741) · <img src="https://img.shields.io/badge/Open-9a6700?style=flat-square" height="18" alt="Open" />
+
+<hr />
+
+### 🟢 **Quarkus**
+
+Fixed artifact metadata loading for integration tests using an already-running test host.
+
+[PR #57221](https://github.com/quarkusio/quarkus/pull/57221) · <img src="https://img.shields.io/badge/Open-9a6700?style=flat-square" height="18" alt="Open" />
+
+<hr />
+
+### 📋 **Super Productivity**
+
+Preserved explicitly selected task priorities when creating tasks through the global add bar in priority-based views.
+
+[PR #12304](https://github.com/super-productivity/super-productivity/pull/12304) · <img src="https://img.shields.io/badge/Open-9a6700?style=flat-square" height="18" alt="Open" />
 
 </td>
 </tr>
