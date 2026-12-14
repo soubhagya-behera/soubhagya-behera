@@ -145,67 +145,83 @@ More projects are available on my <a href="https://github.com/soubhagya-behera?t
 
 # 🌍 Open Source Contributions
 
-<table>
+<p align="center">
+<table width="68%" align="center">
 <tr>
-<td width="50%" valign="top">
-
-<strong>🟢 Merged Contributions</strong>
-
-### 🔵 **Kestra — plugin-serdes**
-
-Fixed nullable Avro union `nullValues` handling consistently across branch orders.
-
-[PR #423](https://github.com/kestra-io/plugin-serdes/pull/423) · <img src="https://img.shields.io/badge/Merged-2da44e?style=flat-square" height="18" alt="Merged" />
-
-<hr />
-
-### 📡 **Streamshub Console**
-
-Added Kafka topic-leader and replica-storage readiness checks for integration-test reliability, Kafka configuration descriptions in resource configuration tables, and deterministic SSE cancellation testing.
-
-[PR #3118](https://github.com/streamshub/console/pull/3118), [PR #3119](https://github.com/streamshub/console/pull/3119), [PR #3158](https://github.com/streamshub/console/pull/3158), [PR #3193](https://github.com/streamshub/console/pull/3193) · <img src="https://img.shields.io/badge/Merged-2da44e?style=flat-square" height="18" alt="Merged" />
-
-<hr />
-
-### 🟢 **Quarkus**
-
-Documented Qute dependency template configuration, including alternative expression syntax and packaging examples.
-
-[PR #58226](https://github.com/quarkusio/quarkus/pull/58226) · <img src="https://img.shields.io/badge/Merged-2da44e?style=flat-square" height="18" alt="Merged" />
-
+<td width="33%" align="center" valign="middle">
+<h1>9</h1>
+<img src="https://img.shields.io/badge/MERGED%20PRs-238636?style=flat-square" alt="Merged PRs"/>
 </td>
-<td width="50%" valign="top">
+<td width="34%" align="center" valign="middle">
+<h1>6</h1>
+<img src="https://img.shields.io/badge/PROJECTS-1f6feb?style=flat-square" alt="Projects"/>
+</td>
+<td width="33%" align="center" valign="middle">
+<h1>6</h1>
+<img src="https://img.shields.io/badge/OPEN%20PRs-b08800?style=flat-square" alt="Open PRs"/>
+</td>
+</tr>
+</table>
+</p>
 
-<strong>🟡 Open Pull Requests</strong>
+### 🏆 Latest Merge
 
-### 🔴 **Kestra**
+<table width="100%">
+<tr>
+<td>
 
-Fixed shutdown handling so a context shutdown failure cannot prevent the worker process from exiting.
+**⚡ Flisk CLI** · <a href="https://github.com/flisk-sh/flisk-cli/pull/939"><img src="https://img.shields.io/badge/PR-%23939-8957e5?style=for-the-badge&logo=github&logoColor=white" height="20" alt="Flisk CLI PR #939"/></a> · <img src="https://img.shields.io/badge/MERGED-238636?style=flat-square" height="20" alt="Merged"/>
 
-[PR #21741](https://github.com/kestra-io/kestra/pull/21741) · <img src="https://img.shields.io/badge/Open-9a6700?style=flat-square" height="18" alt="Open" />
-
-<hr />
-
-### 🟢 **Quarkus**
-
-Fixed artifact metadata loading for integration tests using an already-running test host.
-
-[PR #57221](https://github.com/quarkusio/quarkus/pull/57221) · <img src="https://img.shields.io/badge/Open-9a6700?style=flat-square" height="18" alt="Open" />
-
-<hr />
-
-### 📋 **Super Productivity**
-
-Preserved explicitly selected task priorities when creating tasks through the global add bar in priority-based views.
-
-[PR #12304](https://github.com/super-productivity/super-productivity/pull/12304) · <img src="https://img.shields.io/badge/Open-9a6700?style=flat-square" height="18" alt="Open" />
+Improved Doctor source scanning with a shared run-scoped scanner to avoid duplicate backend source reads while preserving health-route, migration and URL checks.
 
 </td>
 </tr>
 </table>
 
+<details>
+<summary>
+<strong>MERGED CONTRIBUTION HISTORY</strong>
+&nbsp;
+<img src="https://img.shields.io/badge/9-238636?style=flat-square" alt="9 merged PRs"/>
+</summary>
+
+<br/>
+
+| Project | Merged pull requests |
+|:---|:---|
+| Flisk CLI | [#939](https://github.com/flisk-sh/flisk-cli/pull/939) |
+| CogniPipe | [#244](https://github.com/Aakif-Kohari/CogniPipe/pull/244) |
+| MailPilot AI | [#4](https://github.com/debashis-behera-java/MailPilot-AI/pull/4) |
+| Streamshub Console | [#3158](https://github.com/streamshub/console/pull/3158) · [#3193](https://github.com/streamshub/console/pull/3193) · [#3119](https://github.com/streamshub/console/pull/3119) · [#3118](https://github.com/streamshub/console/pull/3118) |
+| Quarkus | [#58226](https://github.com/quarkusio/quarkus/pull/58226) |
+| Kestra | [#423](https://github.com/kestra-io/plugin-serdes/pull/423) |
+
+</details>
+
+<details>
+<summary>
+<strong>OPEN PULL REQUESTS</strong>
+&nbsp;
+<img src="https://img.shields.io/badge/6-b08800?style=flat-square" alt="6 open PRs"/>
+</summary>
+
+<br/>
+
+| Project | Pull request |
+|:---|:---|
+| OnlyRead | [#109](https://github.com/onlyreadai/onlyread/pull/109) |
+| MailPilot AI | [#8](https://github.com/debashis-behera-java/MailPilot-AI/pull/8) |
+| Super Productivity | [#12304](https://github.com/super-productivity/super-productivity/pull/12304) |
+| Kestra | [#21741](https://github.com/kestra-io/kestra/pull/21741) |
+| Quarkus | [#57221](https://github.com/quarkusio/quarkus/pull/57221) |
+| MCP Java Testkit | [#25](https://github.com/senor14/mcp-java-testkit/pull/25) |
+
+</details>
+
 <p align="center">
-More contributions on my <a href="https://github.com/soubhagya-behera">GitHub profile</a>.
+<a href="https://github.com/soubhagya-behera">
+<strong>Explore more contributions on GitHub →</strong>
+</a>
 </p>
 
 # 🛠️ Tech Stack
