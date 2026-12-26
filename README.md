@@ -149,15 +149,15 @@ More projects are available on my <a href="https://github.com/soubhagya-behera?t
 <table width="68%" align="center">
 <tr>
 <td width="33%" align="center" valign="middle">
-<h1>9</h1>
+<h1>22</h1>
 <img src="https://img.shields.io/badge/MERGED%20PRs-238636?style=flat-square" alt="Merged PRs"/>
 </td>
 <td width="34%" align="center" valign="middle">
-<h1>6</h1>
-<img src="https://img.shields.io/badge/PROJECTS-1f6feb?style=flat-square" alt="Projects"/>
+<h1>18</h1>
+<img src="https://img.shields.io/badge/MERGED%20PROJECTS-1f6feb?style=flat-square" alt="Merged Projects"/>
 </td>
 <td width="33%" align="center" valign="middle">
-<h1>6</h1>
+<h1>8</h1>
 <img src="https://img.shields.io/badge/OPEN%20PRs-b08800?style=flat-square" alt="Open PRs"/>
 </td>
 </tr>
@@ -170,9 +170,9 @@ More projects are available on my <a href="https://github.com/soubhagya-behera?t
 <tr>
 <td>
 
-**⚡ Flisk CLI** · <a href="https://github.com/flisk-sh/flisk-cli/pull/939"><img src="https://img.shields.io/badge/PR-%23939-8957e5?style=for-the-badge&logo=github&logoColor=white" height="20" alt="Flisk CLI PR #939"/></a> · <img src="https://img.shields.io/badge/MERGED-238636?style=flat-square" height="20" alt="Merged"/>
+**⚡ Regulus** · <a href="https://github.com/esploro-group/regulus/pull/300"><img src="https://img.shields.io/badge/PR-%23300-8957e5?style=for-the-badge&logo=github&logoColor=white" height="20" alt="Regulus PR #300"/></a> · <img src="https://img.shields.io/badge/MERGED-238636?style=flat-square" height="20" alt="Merged"/>
 
-Improved Doctor source scanning with a shared run-scoped scanner to avoid duplicate backend source reads while preserving health-route, migration and URL checks.
+Fixed locale-dependent ISO 20022 message-type normalization by using Locale.ROOT, so uppercase PAIN.001 validates correctly under a Turkish default locale, with a tr-TR regression test.
 
 </td>
 </tr>
@@ -182,19 +182,31 @@ Improved Doctor source scanning with a shared run-scoped scanner to avoid duplic
 <summary>
 <strong>MERGED CONTRIBUTION HISTORY</strong>
 &nbsp;
-<img src="https://img.shields.io/badge/9-238636?style=flat-square" alt="9 merged PRs"/>
+<img src="https://img.shields.io/badge/22-238636?style=flat-square" alt="22 merged PRs"/>
 </summary>
 
 <br/>
 
 | Project | Merged pull requests |
 |:---|:---|
+| Regulus | [#300](https://github.com/esploro-group/regulus/pull/300) |
+| ONEARMY Community Platform | [#5155](https://github.com/ONEARMY/community-platform/pull/5155) |
+| Ordewell | [#671](https://github.com/ordewell/ordewell/pull/671) |
+| Velloo | [#303](https://github.com/velloo-design/velloo/pull/303) |
+| OpsiMate | [#1556](https://github.com/OpsiMate/OpsiMate/pull/1556) |
+| Floe | [#1153](https://github.com/jannskiee/floe/pull/1153) |
+| MailPilot AI | [#8](https://github.com/debashis-behera-java/MailPilot-AI/pull/8) · [#4](https://github.com/debashis-behera-java/MailPilot-AI/pull/4) |
+| Agav | [#1403](https://github.com/prapaa-ai/agav/pull/1403) |
+| DeskcommCRM | [#6401](https://github.com/melgarafael/DeskcommCRM/pull/6401) |
+| Kestra | [#21741](https://github.com/kestra-io/kestra/pull/21741) |
+| CloudCertPrep | [#511](https://github.com/nastaso/cloudcertprep/pull/511) |
+| CloudCaptain | [#341](https://github.com/nomadicmehul/CloudCaptain/pull/341) |
+| OnlyRead | [#109](https://github.com/onlyreadai/onlyread/pull/109) |
 | Flisk CLI | [#939](https://github.com/flisk-sh/flisk-cli/pull/939) |
 | CogniPipe | [#244](https://github.com/Aakif-Kohari/CogniPipe/pull/244) |
-| MailPilot AI | [#4](https://github.com/debashis-behera-java/MailPilot-AI/pull/4) |
 | Streamshub Console | [#3158](https://github.com/streamshub/console/pull/3158) · [#3193](https://github.com/streamshub/console/pull/3193) · [#3119](https://github.com/streamshub/console/pull/3119) · [#3118](https://github.com/streamshub/console/pull/3118) |
 | Quarkus | [#58226](https://github.com/quarkusio/quarkus/pull/58226) |
-| Kestra | [#423](https://github.com/kestra-io/plugin-serdes/pull/423) |
+| Kestra Plugin Serdes | [#423](https://github.com/kestra-io/plugin-serdes/pull/423) |
 
 </details>
 
@@ -202,17 +214,19 @@ Improved Doctor source scanning with a shared run-scoped scanner to avoid duplic
 <summary>
 <strong>OPEN PULL REQUESTS</strong>
 &nbsp;
-<img src="https://img.shields.io/badge/6-b08800?style=flat-square" alt="6 open PRs"/>
+<img src="https://img.shields.io/badge/8-b08800?style=flat-square" alt="8 open PRs"/>
 </summary>
 
 <br/>
 
 | Project | Pull request |
 |:---|:---|
-| OnlyRead | [#109](https://github.com/onlyreadai/onlyread/pull/109) |
-| MailPilot AI | [#8](https://github.com/debashis-behera-java/MailPilot-AI/pull/8) |
+| Spring Idempotency | [#140](https://github.com/dmitriy-iliyov/spring-idempotency/pull/140) |
+| Jev Resilience | [#78](https://github.com/Vicente-MD/jev-resilience/pull/78) |
+| Talent | [#256](https://github.com/esploro-group/talent/pull/256) |
+| Axelix | [#2229](https://github.com/axelixlabs/axelix/pull/2229) |
+| MailPilot AI | [#9](https://github.com/debashis-behera-java/MailPilot-AI/pull/9) |
 | Super Productivity | [#12304](https://github.com/super-productivity/super-productivity/pull/12304) |
-| Kestra | [#21741](https://github.com/kestra-io/kestra/pull/21741) |
 | Quarkus | [#57221](https://github.com/quarkusio/quarkus/pull/57221) |
 | MCP Java Testkit | [#25](https://github.com/senor14/mcp-java-testkit/pull/25) |
 
