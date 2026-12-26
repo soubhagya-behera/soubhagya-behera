@@ -240,86 +240,35 @@ Added a MockWebServer regression test verifying custom HTTP credential isolation
 
 # 🛠️ Tech Stack
 
-### 💻 Languages
-
 <p align="center">
-<img src="https://cdn.simpleicons.org/openjdk/E76F00" width="20" height="20" alt="Java logo" /> Java &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/python/3776AB" width="20" height="20" alt="Python logo" /> Python &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/javascript/B8860B" width="20" height="20" alt="JavaScript logo" /> JavaScript &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/typescript/3178C6" width="20" height="20" alt="TypeScript logo" /> TypeScript &nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/mdi/database.svg?color=%234169E1" width="20" height="20" alt="Database icon" /> SQL
-</p>
-
-<hr />
-
-### ⚙️ Backend Engineering
-
-<p align="center">
-<img src="https://cdn.simpleicons.org/springboot/5B9E34" width="20" height="20" alt="Spring Boot logo" /> Spring Boot &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/springsecurity/5B9E34" width="20" height="20" alt="Spring Security logo" /> Spring Security &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/spring/5B9E34" width="20" height="20" alt="Spring logo" /> Spring Data JPA &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/hibernate/4E6570" width="20" height="20" alt="Hibernate logo" /> Hibernate &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/nodedotjs/3E8734" width="20" height="20" alt="Node.js logo" /> Node.js &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/express/8A8A8A" width="20" height="20" alt="Express.js logo" /> Express.js &nbsp;&nbsp;&nbsp; REST APIs · JWT · Microservices
-</p>
-
-<hr />
-
-### 🎨 Frontend Development
-
-<p align="center">
-<img src="https://cdn.simpleicons.org/react/0891B2" width="20" height="20" alt="React logo" /> React &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/angular/DD0031" width="20" height="20" alt="Angular logo" /> Angular &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/html5/E34F26" width="20" height="20" alt="HTML5 logo" /> HTML5 &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/css/1572B6" width="20" height="20" alt="CSS3 logo" /> CSS3 &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/tailwindcss/0891B2" width="20" height="20" alt="Tailwind CSS logo" /> Tailwind CSS
-</p>
-
-<hr />
-
-### 🗄️ Databases & Caching
-
-<p align="center">
-<img src="https://cdn.simpleicons.org/postgresql/4169E1" width="20" height="20" alt="PostgreSQL logo" /> PostgreSQL &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/mysql/2E8BC0" width="20" height="20" alt="MySQL logo" /> MySQL &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/mongodb/47A248" width="20" height="20" alt="MongoDB logo" /> MongoDB &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/redis/DC382D" width="20" height="20" alt="Redis and Redisson logo" /> Redis / Redisson
-</p>
-
-<hr />
-
-### 🤖 AI & LLM Engineering
-
-<p align="center">
-<img src="https://cdn.simpleicons.org/spring/5B9E34" width="20" height="20" alt="Spring logo" /> Spring AI &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/googlegemini/8E75FF" width="20" height="20" alt="Gemini API logo" /> Gemini API &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/ollama/5B8DEF" width="20" height="20" alt="Ollama logo" /> Ollama &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/modelcontextprotocol/7B61FF" width="20" height="20" alt="Model Context Protocol (MCP) logo" /> MCP &nbsp;&nbsp;&nbsp; Generative AI · LLM Integration · AI Agents · Agentic AI
-</p>
-
-<hr />
-
-### ☁️ Cloud & DevOps
-
-<p align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="20" height="20" alt="Microsoft Azure logo" /> Microsoft Azure &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/docker/2496ED" width="20" height="20" alt="Docker logo" /> Docker &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/git/F05032" width="20" height="20" alt="Git logo" /> Git &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/githubactions/2088FF" width="20" height="20" alt="GitHub Actions logo" /> GitHub Actions
-</p>
-
-<hr />
-
-### 🧪 Testing & Developer Tools
-
-<p align="center">
-<img src="https://cdn.simpleicons.org/junit5/25A162" width="20" height="20" alt="JUnit 5 logo" /> JUnit 5 &nbsp;&nbsp;&nbsp;
-<img src="https://api.iconify.design/lucide/flask-conical.svg?color=%237B61FF" width="20" height="20" alt="Testing icon" /> Mockito &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/apachemaven/C71A36" width="20" height="20" alt="Apache Maven logo" /> Maven &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/postman/FF6C37" width="20" height="20" alt="Postman logo" /> Postman &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/intellijidea/7A7A7A" width="20" height="20" alt="IntelliJ IDEA logo" /> IntelliJ IDEA &nbsp;&nbsp;&nbsp;
-<img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg" width="20" height="20" alt="VS Code logo" /> VS Code &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/github/7D8590" width="20" height="20" alt="GitHub logo" /> GitHub
+  <!-- For more icons please follow https://github.com/MikeCodesDotNET/ColoredBadges -->
+  <img src="https://raw.githubusercontent.com/MikeCodesDotNET/ColoredBadges/master/svg/dev/languages/java.svg" alt="Java" style="vertical-align:top; margin:4px">
+  <img src="assets/badges/typescript.svg" alt="TypeScript" style="vertical-align:top; margin:4px">
+  <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/languages/js.svg" alt="JavaScript" style="vertical-align:top; margin:4px">
+  <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/languages/python.svg" alt="Python" style="vertical-align:top; margin:4px">
+  <img src="assets/badges/sql.svg" alt="SQL" style="vertical-align:top; margin:4px">
+  <img src="assets/badges/spring-boot.svg" alt="Spring Boot" style="vertical-align:top; margin:4px">
+  <img src="https://raw.githubusercontent.com/MikeCodesDotNET/ColoredBadges/master/svg/dev/frameworks/nodejs.svg" alt="Node.js" style="vertical-align:top; margin:4px">
+  <img src="assets/badges/express.svg" alt="Express.js" style="vertical-align:top; margin:4px">
+  <img src="assets/badges/hibernate.svg" alt="Hibernate" style="vertical-align:top; margin:4px">
+  <img src="assets/badges/spring-security.svg" alt="Spring Security" style="vertical-align:top; margin:4px">
+  <img src="assets/badges/rest-apis.svg" alt="REST APIs" style="vertical-align:top; margin:4px">
+  <img src="assets/badges/microservices.svg" alt="Microservices" style="vertical-align:top; margin:4px">
+  <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/frameworks/react.svg" alt="React" style="vertical-align:top; margin:4px">
+  <img src="assets/badges/tailwind-css.svg" alt="Tailwind CSS" style="vertical-align:top; margin:4px">
+  <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/languages/html.svg" alt="HTML" style="vertical-align:top; margin:4px">
+  <img src="assets/badges/css.svg" alt="CSS" style="vertical-align:top; margin:4px">
+  <img src="assets/badges/postgresql.svg" alt="PostgreSQL" style="vertical-align:top; margin:4px">
+  <img src="assets/badges/mysql.svg" alt="MySQL" style="vertical-align:top; margin:4px">
+  <img src="assets/badges/mongodb.svg" alt="MongoDB" style="vertical-align:top; margin:4px">
+  <img src="assets/badges/redis.svg" alt="Redis" style="vertical-align:top; margin:4px">
+  <img src="https://raw.githubusercontent.com/MikeCodesDotNET/ColoredBadges/master/svg/dev/tools/docker.svg" alt="Docker" style="vertical-align:top; margin:4px">
+  <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/services/aws.svg" alt="AWS" style="vertical-align:top; margin:4px">
+  <img src="assets/badges/azure.svg" alt="Microsoft Azure" style="vertical-align:top; margin:4px">
+  <img src="assets/badges/spring-ai.svg" alt="Spring AI" style="vertical-align:top; margin:4px">
+  <img src="assets/badges/gemini-api.svg" alt="Gemini API" style="vertical-align:top; margin:4px">
+  <img src="assets/badges/ollama.svg" alt="Ollama" style="vertical-align:top; margin:4px">
+  <img src="assets/badges/mcp.svg" alt="MCP" style="vertical-align:top; margin:4px">
 </p>
 
 # 📊 GitHub Activity
