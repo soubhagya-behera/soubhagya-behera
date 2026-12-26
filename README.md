@@ -149,15 +149,15 @@ More projects are available on my <a href="https://github.com/soubhagya-behera?t
 <table width="68%" align="center">
 <tr>
 <td width="33%" align="center" valign="middle">
-<h1>22</h1>
+<h1>23</h1>
 <img src="https://img.shields.io/badge/MERGED%20PRs-238636?style=flat-square" alt="Merged PRs"/>
 </td>
 <td width="34%" align="center" valign="middle">
-<h1>18</h1>
+<h1>19</h1>
 <img src="https://img.shields.io/badge/MERGED%20PROJECTS-1f6feb?style=flat-square" alt="Merged Projects"/>
 </td>
 <td width="33%" align="center" valign="middle">
-<h1>8</h1>
+<h1>7</h1>
 <img src="https://img.shields.io/badge/OPEN%20PRs-b08800?style=flat-square" alt="Open PRs"/>
 </td>
 </tr>
@@ -170,9 +170,9 @@ More projects are available on my <a href="https://github.com/soubhagya-behera?t
 <tr>
 <td>
 
-**⚡ Regulus** · <a href="https://github.com/esploro-group/regulus/pull/300"><img src="https://img.shields.io/badge/PR-%23300-8957e5?style=for-the-badge&logo=github&logoColor=white" height="20" alt="Regulus PR #300"/></a> · <img src="https://img.shields.io/badge/MERGED-238636?style=flat-square" height="20" alt="Merged"/>
+**⚡ Jev Resilience** · <a href="https://github.com/Vicente-MD/jev-resilience/pull/78"><img src="https://img.shields.io/badge/PR-%2378-8957e5?style=for-the-badge&logo=github&logoColor=white" height="20" alt="Jev Resilience PR #78"/></a> · <img src="https://img.shields.io/badge/MERGED-238636?style=flat-square" height="20" alt="Merged"/>
 
-Fixed locale-dependent ISO 20022 message-type normalization by using Locale.ROOT, so uppercase PAIN.001 validates correctly under a Turkish default locale, with a tr-TR regression test.
+Added a MockWebServer regression test verifying custom HTTP credential isolation — the detector receives only its synthetic X-Detector-Key, not the shared payment Authorization header or session cookie.
 
 </td>
 </tr>
@@ -182,13 +182,14 @@ Fixed locale-dependent ISO 20022 message-type normalization by using Locale.ROOT
 <summary>
 <strong>MERGED CONTRIBUTION HISTORY</strong>
 &nbsp;
-<img src="https://img.shields.io/badge/22-238636?style=flat-square" alt="22 merged PRs"/>
+<img src="https://img.shields.io/badge/23-238636?style=flat-square" alt="23 merged PRs"/>
 </summary>
 
 <br/>
 
 | Project | Merged pull requests |
 |:---|:---|
+| Jev Resilience | [#78](https://github.com/Vicente-MD/jev-resilience/pull/78) |
 | Regulus | [#300](https://github.com/esploro-group/regulus/pull/300) |
 | ONEARMY Community Platform | [#5155](https://github.com/ONEARMY/community-platform/pull/5155) |
 | Ordewell | [#671](https://github.com/ordewell/ordewell/pull/671) |
@@ -214,7 +215,7 @@ Fixed locale-dependent ISO 20022 message-type normalization by using Locale.ROOT
 <summary>
 <strong>OPEN PULL REQUESTS</strong>
 &nbsp;
-<img src="https://img.shields.io/badge/8-b08800?style=flat-square" alt="8 open PRs"/>
+<img src="https://img.shields.io/badge/7-b08800?style=flat-square" alt="7 open PRs"/>
 </summary>
 
 <br/>
@@ -222,7 +223,6 @@ Fixed locale-dependent ISO 20022 message-type normalization by using Locale.ROOT
 | Project | Pull request |
 |:---|:---|
 | Spring Idempotency | [#140](https://github.com/dmitriy-iliyov/spring-idempotency/pull/140) |
-| Jev Resilience | [#78](https://github.com/Vicente-MD/jev-resilience/pull/78) |
 | Talent | [#256](https://github.com/esploro-group/talent/pull/256) |
 | Axelix | [#2229](https://github.com/axelixlabs/axelix/pull/2229) |
 | MailPilot AI | [#9](https://github.com/debashis-behera-java/MailPilot-AI/pull/9) |
