@@ -149,31 +149,39 @@ More projects are available on my <a href="https://github.com/soubhagya-behera?t
 <table width="68%" align="center">
 <tr>
 <td width="33%" align="center" valign="middle">
-<h1>23</h1>
+<h1>26</h1>
 <img src="https://img.shields.io/badge/MERGED%20PRs-238636?style=flat-square" alt="Merged PRs"/>
 </td>
 <td width="34%" align="center" valign="middle">
-<h1>19</h1>
+<h1>21</h1>
 <img src="https://img.shields.io/badge/MERGED%20PROJECTS-1f6feb?style=flat-square" alt="Merged Projects"/>
 </td>
 <td width="33%" align="center" valign="middle">
-<h1>7</h1>
+<h1>6</h1>
 <img src="https://img.shields.io/badge/OPEN%20PRs-b08800?style=flat-square" alt="Open PRs"/>
 </td>
 </tr>
 </table>
 </p>
 
-### 🏆 Latest Merge
+### 🏆 Top Merged Contributions
 
-<table width="100%">
+<table width="100%" border="0" cellpadding="4" cellspacing="0">
 <tr>
-<td>
-
-**⚡ Jev Resilience** · <a href="https://github.com/Vicente-MD/jev-resilience/pull/78"><img src="https://img.shields.io/badge/PR-%2378-8957e5?style=for-the-badge&logo=github&logoColor=white" height="20" alt="Jev Resilience PR #78"/></a> · <img src="https://img.shields.io/badge/MERGED-238636?style=flat-square" height="20" alt="Merged"/>
-
-Added a MockWebServer regression test verifying custom HTTP credential isolation — the detector receives only its synthetic X-Detector-Key, not the shared payment Authorization header or session cookie.
-
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/kestra-io/kestra">
+<img src="assets/contributions/kestra.svg" alt="Kestra open source contribution card: 2 merged pull requests across Kestra and Plugin Serdes, Java, with current stars and forks." width="100%" />
+</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/axelixlabs/axelix">
+<img src="assets/contributions/axelix.svg" alt="Axelix open source contribution card: 2 merged pull requests, Java, TypeScript and Kotlin, with current stars and forks." width="100%" />
+</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/streamshub/console">
+<img src="assets/contributions/streamshub.svg" alt="Streamshub Console open source contribution card: 4 merged pull requests, Java, TypeScript and React, with current stars and forks." width="100%" />
+</a>
 </td>
 </tr>
 </table>
@@ -182,13 +190,15 @@ Added a MockWebServer regression test verifying custom HTTP credential isolation
 <summary>
 <strong>MERGED CONTRIBUTION HISTORY</strong>
 &nbsp;
-<img src="https://img.shields.io/badge/23-238636?style=flat-square" alt="23 merged PRs"/>
+<img src="https://img.shields.io/badge/26-073D28?style=flat-square" alt="26 merged PRs"/>
 </summary>
 
 <br/>
 
 | Project | Merged pull requests |
 |:---|:---|
+| Axelix | [#2229](https://github.com/axelixlabs/axelix/pull/2229) · [#2268](https://github.com/axelixlabs/axelix/pull/2268) |
+| Talent | [#256](https://github.com/esploro-group/talent/pull/256) |
 | Jev Resilience | [#78](https://github.com/Vicente-MD/jev-resilience/pull/78) |
 | Regulus | [#300](https://github.com/esploro-group/regulus/pull/300) |
 | ONEARMY Community Platform | [#5155](https://github.com/ONEARMY/community-platform/pull/5155) |
@@ -215,16 +225,15 @@ Added a MockWebServer regression test verifying custom HTTP credential isolation
 <summary>
 <strong>OPEN PULL REQUESTS</strong>
 &nbsp;
-<img src="https://img.shields.io/badge/7-b08800?style=flat-square" alt="7 open PRs"/>
+<img src="https://img.shields.io/badge/6-7C3A00?style=flat-square" alt="6 open PRs"/>
 </summary>
 
 <br/>
 
 | Project | Pull request |
 |:---|:---|
+| OsmAnd | [#27873](https://github.com/osmandapp/OsmAnd/pull/27873) |
 | Spring Idempotency | [#140](https://github.com/dmitriy-iliyov/spring-idempotency/pull/140) |
-| Talent | [#256](https://github.com/esploro-group/talent/pull/256) |
-| Axelix | [#2229](https://github.com/axelixlabs/axelix/pull/2229) |
 | MailPilot AI | [#9](https://github.com/debashis-behera-java/MailPilot-AI/pull/9) |
 | Super Productivity | [#12304](https://github.com/super-productivity/super-productivity/pull/12304) |
 | Quarkus | [#57221](https://github.com/quarkusio/quarkus/pull/57221) |
