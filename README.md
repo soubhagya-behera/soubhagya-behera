@@ -166,25 +166,33 @@ More projects are available on my <a href="https://github.com/soubhagya-behera?t
 
 ### 🏆 Top Merged Contributions
 
-<table width="100%" border="0" cellpadding="4" cellspacing="0">
-<tr>
-<td width="33%" align="center" valign="top">
-<a href="https://github.com/kestra-io/kestra">
-<img src="assets/contributions/kestra.svg" alt="Kestra open source contribution card: 2 merged pull requests across Kestra and Plugin Serdes, Java, with current stars and forks." width="100%" />
-</a>
-</td>
-<td width="33%" align="center" valign="top">
-<a href="https://github.com/axelixlabs/axelix">
-<img src="assets/contributions/axelix.svg" alt="Axelix open source contribution card: 2 merged pull requests, Java, TypeScript and Kotlin, with current stars and forks." width="100%" />
-</a>
-</td>
-<td width="33%" align="center" valign="top">
-<a href="https://github.com/streamshub/console">
-<img src="assets/contributions/streamshub.svg" alt="Streamshub Console open source contribution card: 4 merged pull requests, Java, TypeScript and React, with current stars and forks." width="100%" />
-</a>
-</td>
-</tr>
-</table>
+**01 · Kestra**
+
+`Java` · ![2 merged PRs](https://img.shields.io/badge/2_merged_PRs-238636?style=flat-square)
+
+[#21741](https://github.com/kestra-io/kestra/pull/21741) · [#423](https://github.com/kestra-io/plugin-serdes/pull/423)
+
+Shutdown reliability and Avro serialization improvements.
+
+---
+
+**02 · Axelix**
+
+`Java` · `TypeScript` · `Kotlin` · ![2 merged PRs](https://img.shields.io/badge/2_merged_PRs-238636?style=flat-square)
+
+[#2229](https://github.com/axelixlabs/axelix/pull/2229) · [#2268](https://github.com/axelixlabs/axelix/pull/2268)
+
+OpenAPI model generation and version-handling improvements.
+
+---
+
+**03 · Streamshub Console**
+
+`Java` · `TypeScript` · `React` · ![4 merged PRs](https://img.shields.io/badge/4_merged_PRs-238636?style=flat-square)
+
+[#3158](https://github.com/streamshub/console/pull/3158) · [#3193](https://github.com/streamshub/console/pull/3193) · [#3118](https://github.com/streamshub/console/pull/3118) · [#3119](https://github.com/streamshub/console/pull/3119)
+
+Kafka configuration UX and integration-test reliability.
 
 <details>
 <summary>
