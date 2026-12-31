@@ -65,7 +65,7 @@ open_to:
 </table>
 </p>
 
-### 🏆 Top Merged Contributions
+### 🏆 Top 3 Merged Contributions
 
 **01 · [Kestra](https://github.com/kestra-io/kestra)** · `Java` · ![2 merged PRs](https://img.shields.io/badge/2_merged_PRs-238636?style=flat-square)
 <br/>
