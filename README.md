@@ -67,19 +67,19 @@ open_to:
 
 ### 🏆 Top 3 Merged Contributions
 
-**01 · [Kestra](https://github.com/kestra-io/kestra)** · `Java` · ![2 merged PRs](https://img.shields.io/badge/2_merged_PRs-8957E5?style=flat-square)
+**01 ·** <a href="https://github.com/kestra-io/kestra"><img src="https://avatars.githubusercontent.com/u/59033362?v=4" width="24" height="24" alt="Kestra organization avatar" align="absmiddle" /> <strong>Kestra</strong></a> · `Java` · ![2 merged PRs](https://img.shields.io/badge/2_merged_PRs-8957E5?style=flat-square)
 <br/>
 [<kbd>PR #21741 ↗</kbd>](https://github.com/kestra-io/kestra/pull/21741) [<kbd>PR #423 ↗</kbd>](https://github.com/kestra-io/plugin-serdes/pull/423) · <sub>Shutdown reliability and Avro serialization improvements.</sub>
 
 ---
 
-**02 · [Axelix](https://github.com/axelixlabs/axelix)** · `Java` · `TypeScript` · `Kotlin` · ![2 merged PRs](https://img.shields.io/badge/2_merged_PRs-8957E5?style=flat-square)
+**02 ·** <a href="https://github.com/axelixlabs/axelix"><img src="https://avatars.githubusercontent.com/u/222777239?v=4" width="24" height="24" alt="Axelix organization avatar" align="absmiddle" /> <strong>Axelix</strong></a> · `Java` · `TypeScript` · `Kotlin` · ![2 merged PRs](https://img.shields.io/badge/2_merged_PRs-8957E5?style=flat-square)
 <br/>
 [<kbd>PR #2229 ↗</kbd>](https://github.com/axelixlabs/axelix/pull/2229) [<kbd>PR #2268 ↗</kbd>](https://github.com/axelixlabs/axelix/pull/2268) · <sub>OpenAPI model generation and version-handling improvements.</sub>
 
 ---
 
-**03 · [Streamshub Console](https://github.com/streamshub/console)** · `Java` · `TypeScript` · `React` · ![4 merged PRs](https://img.shields.io/badge/4_merged_PRs-8957E5?style=flat-square)
+**03 ·** <a href="https://github.com/streamshub/console"><img src="https://avatars.githubusercontent.com/u/167987515?v=4" width="24" height="24" alt="Streamshub organization avatar" align="absmiddle" /> <strong>Streamshub Console</strong></a> · `Java` · `TypeScript` · `React` · ![4 merged PRs](https://img.shields.io/badge/4_merged_PRs-8957E5?style=flat-square)
 <br/>
 [<kbd>PR #3158 ↗</kbd>](https://github.com/streamshub/console/pull/3158) [<kbd>PR #3193 ↗</kbd>](https://github.com/streamshub/console/pull/3193) [<kbd>PR #3118 ↗</kbd>](https://github.com/streamshub/console/pull/3118) [<kbd>PR #3119 ↗</kbd>](https://github.com/streamshub/console/pull/3119) · <sub>Kafka configuration UX and integration-test reliability.</sub>
 
