@@ -166,33 +166,21 @@ More projects are available on my <a href="https://github.com/soubhagya-behera?t
 
 ### 🏆 Top Merged Contributions
 
-**01 · Kestra**
-
-`Java` · ![2 merged PRs](https://img.shields.io/badge/2_merged_PRs-238636?style=flat-square)
-
-[#21741](https://github.com/kestra-io/kestra/pull/21741) · [#423](https://github.com/kestra-io/plugin-serdes/pull/423)
-
-Shutdown reliability and Avro serialization improvements.
+**01 · [Kestra](https://github.com/kestra-io/kestra)** · `Java` · ![2 merged PRs](https://img.shields.io/badge/2_merged_PRs-238636?style=flat-square)
+<br/>
+[<kbd>PR #21741 ↗</kbd>](https://github.com/kestra-io/kestra/pull/21741) [<kbd>PR #423 ↗</kbd>](https://github.com/kestra-io/plugin-serdes/pull/423) · <sub>Shutdown reliability and Avro serialization improvements.</sub>
 
 ---
 
-**02 · Axelix**
-
-`Java` · `TypeScript` · `Kotlin` · ![2 merged PRs](https://img.shields.io/badge/2_merged_PRs-238636?style=flat-square)
-
-[#2229](https://github.com/axelixlabs/axelix/pull/2229) · [#2268](https://github.com/axelixlabs/axelix/pull/2268)
-
-OpenAPI model generation and version-handling improvements.
+**02 · [Axelix](https://github.com/axelixlabs/axelix)** · `Java` · `TypeScript` · `Kotlin` · ![2 merged PRs](https://img.shields.io/badge/2_merged_PRs-238636?style=flat-square)
+<br/>
+[<kbd>PR #2229 ↗</kbd>](https://github.com/axelixlabs/axelix/pull/2229) [<kbd>PR #2268 ↗</kbd>](https://github.com/axelixlabs/axelix/pull/2268) · <sub>OpenAPI model generation and version-handling improvements.</sub>
 
 ---
 
-**03 · Streamshub Console**
-
-`Java` · `TypeScript` · `React` · ![4 merged PRs](https://img.shields.io/badge/4_merged_PRs-238636?style=flat-square)
-
-[#3158](https://github.com/streamshub/console/pull/3158) · [#3193](https://github.com/streamshub/console/pull/3193) · [#3118](https://github.com/streamshub/console/pull/3118) · [#3119](https://github.com/streamshub/console/pull/3119)
-
-Kafka configuration UX and integration-test reliability.
+**03 · [Streamshub Console](https://github.com/streamshub/console)** · `Java` · `TypeScript` · `React` · ![4 merged PRs](https://img.shields.io/badge/4_merged_PRs-238636?style=flat-square)
+<br/>
+[<kbd>PR #3158 ↗</kbd>](https://github.com/streamshub/console/pull/3158) [<kbd>PR #3193 ↗</kbd>](https://github.com/streamshub/console/pull/3193) [<kbd>PR #3118 ↗</kbd>](https://github.com/streamshub/console/pull/3118) [<kbd>PR #3119 ↗</kbd>](https://github.com/streamshub/console/pull/3119) · <sub>Kafka configuration UX and integration-test reliability.</sub>
 
 <details>
 <summary>
