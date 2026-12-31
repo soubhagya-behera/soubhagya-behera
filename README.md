@@ -1,4 +1,4 @@
-# 👨‍💻 About Me
+# <img src="assets/readme-animations/wave.gif" height="30" alt="Waving hand" align="absmiddle" /> About Me
 
 ```yaml
 name: Soubhagya Kumar Behera
@@ -44,7 +44,7 @@ open_to:
 
 </div>
 
-# 🌍 Open Source Contributions
+# <img src="assets/readme-animations/globe.gif" height="30" alt="Rotating globe" align="absmiddle" /> Open Source Contributions
 
 <p align="center">
 <table width="68%" align="center">
@@ -65,7 +65,7 @@ open_to:
 </table>
 </p>
 
-### 🏆 Top 3 Merged Contributions
+### <img src="assets/readme-animations/trophy.gif" height="30" alt="Sparkling trophy" align="absmiddle" /> Top 3 Merged Contributions
 
 **01 ·** <a href="https://github.com/kestra-io/kestra"><img src="https://avatars.githubusercontent.com/u/59033362?v=4" width="24" height="24" alt="Kestra organization avatar" align="absmiddle" /> <strong>Kestra</strong></a> · `Java` · ![2 merged PRs](https://img.shields.io/badge/2_merged_PRs-8957E5?style=flat-square)
 <br/>
@@ -144,7 +144,7 @@ open_to:
 </a>
 </p>
 
-# 🛠️ Tech Stack
+# <img src="assets/readme-animations/tools.gif" height="30" alt="Rotating gears" align="absmiddle" /> Tech Stack
 
 <p align="center">
   <!-- For more icons please follow https://github.com/MikeCodesDotNET/ColoredBadges -->
@@ -177,7 +177,7 @@ open_to:
   <img src="assets/badges/mcp.svg" alt="MCP" style="vertical-align:top; margin:4px">
 </p>
 
-# 📊 GitHub Activity
+# <img src="assets/readme-animations/activity.gif" height="30" alt="Animated activity chart" align="absmiddle" /> GitHub Activity
 
 <p align="center">
 <img src="https://streak-stats.demolab.com/?user=soubhagya-behera&theme=github-dark&hide_border=true" alt="GitHub contribution statistics showing total contributions, current streak and longest streak." />
